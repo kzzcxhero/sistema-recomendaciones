@@ -1,0 +1,54 @@
+/* Carrusel */
+.carousel-inner img {
+  width: 100%;
+  height: 300px; /* Ajusta la altura que desees */
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Imágenes de productos */
+.producto-card img {
+  width: 100%;
+  height: 200px; /* Ajusta según tu diseño */
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Contenedores de productos */
+.producto-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.producto-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Botón de Ver más */
+.btn-vermas {
+  background-color: #0d6efd;
+  color: white;
+  border-radius: 20px;
+  padding: 5px 15px;
+  transition: background 0.3s;
+}
+
+.btn-vermas:hover {
+  background-color: #084298;
+}
+
+/* Carrusel - Imágenes del mismo tamaño */
+#carouselExample .carousel-inner img {
+  width: 100%;
+  height: 350px; /* Ajusta la altura a tu gusto */
+  object-fit: cover; /* Mantiene proporción sin deformar */
+  border-radius: 10px;
+}
+@media (max-width: 768px) {
+  #carouselExample .carousel-inner img {
+    height: 220px; /* Más pequeño en móviles */
+  }
+}
+
